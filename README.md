@@ -1,0 +1,1 @@
+# bad_debt_prediction_app
